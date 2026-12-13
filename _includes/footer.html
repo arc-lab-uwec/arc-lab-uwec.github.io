@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>{{ site.lab_name }}</h2>
+      <p>{{ site.department }}<br>
+         {{ site.building }}<br>
+         {{ site.university }}<br>
+         {{ site.city }}</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <p>Rohit Singla, Ph.D.<br>Faculty Lead, ARC Lab<br>
+         <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    <div>
+      <h2>Links</h2>
+      <ul>
+        {% if site.personal_site_url and site.personal_site_url != "" %}<li><a href="{{ site.personal_site_url }}">Dr. Singla's faculty website</a></li>{% endif %}
+        {% if site.scholar_url and site.scholar_url != "" %}<li><a href="{{ site.scholar_url }}">Google Scholar</a></li>{% endif %}
+        {% if site.lab_github_url and site.lab_github_url != "" %}<li><a href="{{ site.lab_github_url }}">ARC Lab on GitHub</a></li>{% endif %}
+        {% if site.faculty_github_url and site.faculty_github_url != "" %}<li><a href="{{ site.faculty_github_url }}">Dr. Singla on GitHub</a></li>{% endif %}
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-note">
+    <p>&copy; {{ site.time | date: '%Y' }} {{ site.lab_name }}. This site is maintained by the ARC Lab and is not an official {{ site.university }} website.</p>
+  </div>
+</footer>

@@ -1,0 +1,65 @@
+faculty:
+  name: Rohit Singla, Ph.D.
+  title: Assistant Professor
+  lab_role: Faculty Lead, ARC Lab
+  show_extended: false   # true adds research talks and peer-review service to the People page
+  department: Department of Physics and Astronomy
+  program: Assistive Systems and Robotics Engineering (ASRE) Program
+  office: Phillips Science Hall 233
+  email: singlar@uwec.edu
+  photo: /assets/images/rohit-singla.jpg
+  bio:
+    - >-
+      Rohit Singla is an Assistant Professor in the Department of Physics and
+      Astronomy at the University of Wisconsin–Eau Claire, where he teaches and
+      conducts research in the Assistive Systems and Robotics Engineering (ASRE)
+      program and serves as Faculty Lead of the ARC Lab. He joined UW–Eau Claire
+      in August 2025. His research areas are assistive robotics and control,
+      haptics and teleoperation, human–robot interaction and shared autonomy.
+    - >-
+      Before UW–Eau Claire, he was a postdoctoral researcher in the Robotics and
+      Intelligent Systems Laboratory at Universidad de O'Higgins, Chile
+      (2024–2025), and a visiting researcher at the L3S Research Center, Leibniz
+      Universität Hannover, Germany (summer 2025). He was an Assistant Professor
+      of Mechanical Engineering at Amity University Uttar Pradesh, India
+      (2017–2024), where he led the mechatronics laboratory and robotics club.
+  education:
+    - degree: Ph.D., Manufacturing Processes and Automation Engineering
+      school: University of Delhi, India
+      year: 2021
+      detail: "Dissertation: Investigation of Dynamics and Control Techniques for Master-Slave Robot Tracking"
+    - degree: M.Tech., Manufacturing Systems Engineering
+      school: Sant Longowal Institute of Engineering & Technology, India
+      year: 2012
+      detail: Academic Medalist
+    - degree: B.Tech., Mechanical Engineering
+      school: Kurukshetra University, India
+      year: 2010
+      detail: Academic Medalist
+  talks:
+    - "Robust Estimation in Teleoperated Robotics. Early-Career Researchers Session, IEEE RAS ICRA 2025 LA@Chile Satellite, Santiago, Chile, May 2025."
+    - "Teleoperation in Robotics: Bridging Control and Human-Robot Interaction. Third Latin American Summer School on Robotics (LACORO 2024), Chile, December 2024."
+  reviewing:
+    - Nonlinear Dynamics
+    - IEEE Robotics and Automation Letters
+    - IEEE Transactions on Aerospace and Electronic Systems
+    - Robotics and Autonomous Systems
+    - Robotica
+    - Journal of Intelligent & Robotic Systems
+    - International Journal of Dynamics and Control
+    - Advanced Robotics
+    - Intelligent Unmanned Technologies and Systems
+    - Academia Quantum
+
+# Text-only student profiles. Do not add photos or biographies without the
+# student's explicit permission.
+students:
+  - name: Payton Triebold
+    role: Undergraduate Researcher
+    project_id: safety-shared-autonomy
+  - name: Troy VerStrate
+    role: Undergraduate Researcher
+    project_id: haptic-guidance
+  - name: Aiden Lee
+    role: Undergraduate Researcher
+    project_id: vision-tendon-hand

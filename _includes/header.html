@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/arc-logo-horizontal.png' | relative_url }}" width="900" height="290"
+           alt="ARC Lab, Assistive Robotics and Control Laboratory, home">
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        {% for item in site.data.navigation %}
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

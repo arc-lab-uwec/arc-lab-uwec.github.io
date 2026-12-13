@@ -1,0 +1,12 @@
+<ul class="pub-list">
+  {% for pub in include.items %}
+  <li>
+    <span class="tag tag-{{ pub.status }}">{{ pub.status_label }}</span>
+    <p class="pub-title">{{ pub.title }}</p>
+    {% if pub.authors and pub.authors != "" %}<p>{{ pub.authors }}</p>{% endif %}
+    <p class="pub-venue">{{ pub.venue }}</p>
+    {% if pub.note %}<p class="pub-venue">{{ pub.note }}</p>{% endif %}
+    {% if pub.doi and pub.doi != "" %}<p><a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a></p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

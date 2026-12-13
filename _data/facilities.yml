@@ -1,0 +1,46 @@
+- name: UFactory xArm 7 manipulator
+  image: /assets/images/xarm7.jpg
+  image_alt: White seven-joint UFactory xArm 7 robotic arm with gripper
+  text: >-
+    A seven-degree-of-freedom collaborative robot arm used for assistive
+    manipulation experiments, programmed through the xArm Python SDK.
+  specs:
+    - 7 degrees of freedom
+    - 700 mm reach, 3.5 kg maximum payload
+    - ±0.1 mm repeatability
+    - Gripper G2
+
+- name: Assistive manipulation setup
+  image: /assets/images/assistive-setup-front.jpg
+  image_alt: xArm 7 facing a small NAO humanoid robot across a lab table
+  text: >-
+    A benchtop arrangement for studying robot motion near a boundary. A NAO
+    humanoid robot serves as a non-human stand-in for the person during
+    spoon-delivery experiments.
+  specs: []
+
+- name: 3D Systems Touch X haptic device
+  image: /assets/images/touchx-closeup.jpg
+  image_alt: A hand holding the stylus of a Touch X haptic device
+  text: >-
+    A desktop haptic interface that tracks a handheld stylus and pushes back with
+    force feedback.
+  specs:
+    - 6-DoF position sensing
+    - 3-DoF force feedback
+
+- name: Experimental haptic workstation
+  image: /assets/images/touchx-haptic-workstation.jpg
+  image_alt: Touch X device, keyboard and monitor showing a virtual brain task
+  text: >-
+    The Touch X connected to a workstation running virtual task environments,
+    such as a biopsy-inspired brain task with a programmed depth boundary.
+  specs: []
+
+- name: Vision-controlled tendon-driven robotic hand
+  image: ""          # add a photo path when available
+  image_alt: ""
+  text: >-
+    A tendon-driven robotic hand used to study vision-based control and to
+    characterize performance experimentally.
+  specs: []

@@ -1,0 +1,14 @@
+<ol class="news-list">
+  {% for item in site.data.news limit: include.limit %}
+  <li>
+    <div class="news-meta">
+      <span class="news-date">{{ item.date }}</span>
+      <span class="tag tag-{{ item.status }}">{{ item.status | capitalize }}</span>
+    </div>
+    <div>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.text }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ol>

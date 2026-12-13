@@ -1,0 +1,14 @@
+year: 2026
+show_amounts: false   # true shows dollar amounts on the Research page
+public_awards:
+  - Vicki Lord Larson and James Larson Tenure-Track Time Reassignment Collaborative Research Program
+  - Academic-Year Student-Faculty Research Collaboration grants (two awards)
+total: "$11,772"
+student_support: "$5,972"
+awards:
+  - name: Vicki Lord Larson and James Larson Tenure-Track Time Reassignment Collaborative Research Program
+    amount: "$7,000"
+  - name: Academic-Year Student-Faculty Research Collaboration grant
+    amount: "$2,492"
+  - name: Academic-Year Student-Faculty Research Collaboration grant
+    amount: "$2,280"

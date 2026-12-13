@@ -1,0 +1,12 @@
+- title: Assistive robotics
+  text: Robotic assistance for everyday tasks, including assistive manipulation such as spoon delivery.
+- title: Haptic interaction and teleoperation
+  text: Force feedback and remote operation that help a person feel and guide what a robot or simulation is doing.
+- title: Intelligent robotic systems
+  text: Robots that combine sensing, including vision, with control to act on what they perceive.
+- title: Control theory and dynamical systems
+  text: Mathematical models and controllers for systems affected by noise, delay and uncertainty.
+- title: Safety-aware human–robot interaction
+  text: Constraints and control strategies for robots that work close to people.
+- title: Undergraduate-centered experimental research
+  text: Students build, test and report on real experiments with faculty mentorship.

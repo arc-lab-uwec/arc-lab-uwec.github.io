@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------
+# ARC Lab website settings. Restart the local preview after editing.
+# ---------------------------------------------------------------
+title: ARC Lab
+lab_name: Assistive Robotics & Control Laboratory
+description: >-
+  The Assistive Robotics & Control Laboratory (ARC Lab) at the University of
+  Wisconsin–Eau Claire conducts undergraduate-centered research in
+  human-centered robotics and intelligent control.
+url: "https://arc-lab-uwec.github.io"
+baseurl: ""
+lang: en
+
+# Contact
+email: singlar@uwec.edu
+department: Department of Physics and Astronomy
+university: University of Wisconsin–Eau Claire
+building: Phillips Science Hall
+city: Eau Claire, WI
+
+# Links. Set a value to "" to hide that link everywhere.
+# Hidden until the personal site is live. Then set it to "https://dr-singla.github.io/"
+personal_site_url: ""
+scholar_url: "https://scholar.google.com/citations?user=9k0E1bUAAAAJ&hl=en"
+faculty_github_url: "https://github.com/dr-singla"
+lab_github_url: "https://github.com/arc-lab-uwec"
+
+# Used by search engines and link previews
+logo: /assets/images/arc-logo-square.png
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      image: /assets/images/arc-logo-square.png
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - preview.sh
+  - vendor

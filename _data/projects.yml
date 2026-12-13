@@ -1,0 +1,68 @@
+# One entry per research project. Reusable for a personal faculty site.
+#   github_repo:        e.g. "https://github.com/arc-lab-uwec/spoon-delivery-safety"
+#   documentation_url:  link to a wiki, protocol, dataset or write-up
+# Leave them "" until the link exists; the button then stays hidden.
+- id: safety-shared-autonomy
+  title: Safety-Aware Shared Autonomy for Assistive Robotic Manipulation
+  student: Payton Triebold
+  status: Active
+  platform: UFactory xArm 7
+  summary: >-
+    How can a robot help with a task close to a person's face while respecting a
+    safety boundary? This project studies endpoint-constrained safety strategies
+    using assistive robotic spoon delivery as the test task.
+  focus:
+    - Endpoint-constrained safety strategies
+    - Assistive robotic spoon delivery
+    - Experimental evaluation on a robotic manipulator
+  preliminary_finding: >-
+    In a 50-trial benchtop study with a fixed strategy order, redirecting unsafe
+    targets completed 25 of 25 trials and blocking them completed 15 of 25. All
+    completed endpoints respected the 80 mm boundary. The full motion path was
+    not verified, so this does not establish safe motion or safety for human use.
+  image: /assets/images/xarm7-assistive-setup.jpg
+  image_alt: UFactory xArm 7 beside a small NAO humanoid robot on a lab table
+  github_repo: ""
+  documentation_url: ""
+
+- id: haptic-guidance
+  title: Experimental Evaluation of Haptic Guidance for Assistive Interaction Tasks
+  student: Troy VerStrate
+  status: Active
+  platform: 3D Systems Touch X
+  summary: >-
+    Can force feedback help a person be more precise? This project uses the
+    Touch X haptic device to study guidance in precision tasks set in
+    biopsy-inspired experimental environments.
+  focus:
+    - Touch X haptic interaction
+    - Precision tasks with force feedback
+    - Biopsy-inspired experimental environments
+  preliminary_finding: >-
+    In a 40-trial, single-operator, fixed-order experiment, mean depth error was
+    lower with haptic guidance (2.40 mm vs. 8.89 mm). The result is descriptive
+    and does not establish clinical effectiveness; a counterbalanced study with
+    multiple participants is needed.
+  image: /assets/images/touchx-haptic-workstation.jpg
+  image_alt: Touch X haptic device next to a monitor showing a virtual brain task
+  github_repo: ""
+  documentation_url: ""
+
+- id: vision-tendon-hand
+  title: Experimental Characterization of a Vision-Controlled Tendon-Driven Robotic Hand
+  student: Aiden Lee
+  status: Active
+  platform: Tendon-driven robotic hand
+  summary: >-
+    This project examines how well a tendon-driven robotic hand performs when it
+    is controlled through vision, using experimental characterization and
+    performance evaluation.
+  focus:
+    - Vision-based control
+    - Robotic hand characterization
+    - Experimental performance evaluation
+  preliminary_finding: ""
+  image: ""          # add e.g. /assets/images/vision-hand.jpg when a photo exists
+  image_alt: ""
+  github_repo: ""
+  documentation_url: ""

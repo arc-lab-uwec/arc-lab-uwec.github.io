@@ -1,0 +1,9 @@
+<ol class="citation-list">
+  {% for pub in include.items %}{% if pub.selected %}
+  <li>
+    {{ pub.authors }} ({{ pub.year }}). <span class="pub-title-inline">{{ pub.title }}</span>.
+    <em>{{ pub.venue }}</em>{% if pub.details and pub.details != "" %}, {{ pub.details }}{% endif %}.
+    {% if pub.doi and pub.doi != "" %}<a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a>{% endif %}
+  </li>
+  {% endif %}{% endfor %}
+</ol>

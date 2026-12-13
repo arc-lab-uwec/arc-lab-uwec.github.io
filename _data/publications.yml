@@ -1,0 +1,183 @@
+# Reusable on a personal faculty site.
+# All faculty DOIs below were checked against Crossref on 2026-12-08.
+# "selected: true" shows a faculty paper on the lab site; false keeps it on file only
+# (for the CV or a future personal site). Change freely.
+# Rules: never guess a DOI, page range or coauthor. Update "status" only when
+# there is written confirmation (acceptance email, programme, published record).
+
+# ---------------- ARC Lab research outputs (with students) ----------------
+lab_papers:
+  - title: Rise-Only Slew Limiting for Contact Transitions in a Haptic Surgical Trainer
+    authors: "Troy VerStrate and Rohit Singla"
+    venue: World Conference on Autonomous Intelligent Systems & Robotics (WcAISR 2027)
+    year: 2027
+    status: accepted
+    status_label: Accepted conference paper
+    doi: ""     # add only after the paper is published
+    note: Presentation expected January 2027.
+
+lab_presentations:
+  - title: Endpoint-Constrained Safety Strategies for Assistive Robotic Spoon Delivery
+    authors: "Payton Triebold and Rohit Singla"
+    venue: Poster, WiSys SPARK Symposium, University of Wisconsin–Eau Claire, July 2026
+    status: completed
+    status_label: Poster presented
+  - title: Evaluating Haptic Guidance in a Biopsy-Inspired Precision Task Using the Touch X Interface
+    authors: "Troy VerStrate and Rohit Singla"
+    venue: Poster, WiSys SPARK Symposium, University of Wisconsin–Eau Claire, July 2026
+    status: completed
+    status_label: Poster presented
+
+lab_submissions:
+  - title: Research abstracts submitted to NCUR 2027
+    authors: "Payton Triebold; Troy VerStrate"   # TODO: add titles and full author lists
+    venue: National Conference on Undergraduate Research, submitted December 2026
+    status: submitted
+    status_label: Submitted, not yet accepted
+
+# ---------------- Faculty scholarship ----------------
+faculty_in_press:
+  # TODO VERIFY: add the author list exactly as it appears on the proof.
+  - title: "Stroock–Varadhan Structured Counter-Noise Control for Quantum Systems under Markov-Modulated Lévy Disturbances"
+    authors: ""
+    venue: Quantum Information Processing (Springer)
+    status: accepted
+    status_label: Accepted for publication, November 2026
+    doi: ""
+
+faculty_journals:
+  - authors: "R. Singla, R. Verschae, H. Parthasarathy"
+    title: Large deviation-based noise mitigation in coupled quantum robotic systems
+    venue: Quantum Information Processing
+    details: "24, 358"
+    year: 2025
+    doi: "10.1007/s11128-025-04982-5"
+    selected: true
+  - authors: "R. Singla, R. Verschae, S. Escaida, H. Parthasarathy"
+    title: Estimating time-varying delays and parametric uncertainties in teleoperated robots
+    venue: Nonlinear Dynamics
+    details: "113, 9861–9881"
+    year: 2025
+    doi: "10.1007/s11071-024-10602-1"
+    selected: true
+  - authors: "B. Gupta, J. Jena, R. Singla"
+    title: Propagation and interaction of waves in non-ideal magnetogasdynamics
+    venue: Ricerche di Matematica
+    details: "73, 2549–2577"
+    year: 2024
+    doi: "10.1007/s11587-022-00734-0"
+    selected: false
+  - authors: "R. Rana, R. Singla, H. Parthasarathy"
+    title: Robotic controller design for sporadic events using large deviations theory
+    venue: Nonlinear Dynamics
+    details: "110, 2481–2499"
+    year: 2022
+    doi: "10.1007/s11071-022-07758-z"
+    selected: true
+  - authors: "B. Gupta, R. Singla"
+    title: On singular surface theory to study steepening of waves in non ideal magnetogasdynamics
+    venue: Ricerche di Matematica
+    details: "71, 253–263"
+    year: 2022
+    doi: "10.1007/s11587-021-00675-0"
+    selected: false
+  - authors: "R. Singla, H. Parthasarathy"
+    title: "Quantum robots perturbed by Lévy processes: stochastic analysis and simulations"
+    venue: Communications in Nonlinear Science and Numerical Simulation
+    details: "83, 105142"
+    year: 2020
+    doi: "10.1016/j.cnsns.2019.105142"
+    selected: false
+  - authors: "R. Singla, H. Parthasarathy"
+    title: "Teleoperation of robots carrying current intensity via electromagnetic fields – a quantum mechanical analysis"
+    venue: Results in Physics
+    details: "14, 102415"
+    year: 2019
+    doi: "10.1016/j.rinp.2019.102415"
+    selected: true
+  - authors: "R. Singla, H. Parthasarathy"
+    title: Simple exclusion model applied to nano-robots
+    venue: Robotics and Autonomous Systems
+    details: "96, 15–25"
+    year: 2017
+    doi: "10.1016/j.robot.2017.05.009"
+    selected: false
+  - authors: "R. Singla, H. Parthasarathy, V. Agarwal"
+    title: "Classical robots perturbed by Lévy processes: analysis and Lévy disturbance rejection methods"
+    venue: Nonlinear Dynamics
+    details: "89, 553–575"
+    year: 2017
+    doi: "10.1007/s11071-017-3471-8"
+    selected: true
+  - authors: "R. Singla, H. Parthasarathy, V. Agarwal, R. Rana"
+    title: Feedback optimization problem for master–slave teleoperation tracking in the presence of random noise in dynamics and feedback
+    venue: Nonlinear Dynamics
+    details: "86, 559–586"
+    year: 2016
+    doi: "10.1007/s11071-016-2908-9"
+    selected: true
+  - authors: "R. Singla, V. Agarwal, H. Parthasarathy"
+    title: Statistical analysis of tracking and parametric estimation errors in a 2-link robot based on Lyapunov function
+    venue: Nonlinear Dynamics
+    details: "82, 217–238"
+    year: 2015
+    doi: "10.1007/s11071-015-2151-9"
+    selected: true
+
+faculty_conferences:
+  - authors: "A. Anand, R. Singla"
+    title: Neural Networks-Based Control Framework for Teleoperation System
+    venue: "Recent Developments in Control, Automation and Power Engineering (RDCAPE 2023), Lecture Notes in Electrical Engineering"
+    details: "vol. 1303, pp. 129–141"
+    year: 2025
+    doi: "10.1007/978-981-96-0047-2_12"
+    selected: true
+  - authors: "E. V. Anirudh Anand, R. Singla"
+    title: Nonlinear control for teleoperation systems with time delay and random feedback errors
+    venue: 10th International Conference on Signal Processing and Integrated Networks (SPIN)
+    details: "pp. 558–561"
+    year: 2023
+    doi: "10.1109/SPIN57001.2023.10116846"
+    selected: true
+  - authors: "S. Sharma, R. Singla"
+    title: ANFIS Based-Kinematic Modeling of 2R Robotic Arm
+    venue: 10th International Conference on Signal Processing and Integrated Networks (SPIN)
+    details: "pp. 567–570"
+    year: 2023
+    doi: "10.1109/SPIN57001.2023.10116154"
+    selected: false
+  - authors: "B. L. S. Gopal, R. Singla"
+    title: Design and Analysis of a Spherical Joint Mechanism for Robotic Manipulators
+    venue: "Advances in Engineering Design (FLAME 2022), Lecture Notes in Mechanical Engineering"
+    details: "pp. 93–101"
+    year: 2023
+    doi: "10.1007/978-981-99-3033-3_10"
+    selected: false
+  - authors: "A. Tripathi, R. Singla"
+    title: Surface Roughness Prediction of 3D Printed Surface Using Artificial Neural Networks
+    venue: "Advances in Interdisciplinary Engineering, Lecture Notes in Mechanical Engineering"
+    details: "pp. 109–120"
+    year: 2021
+    doi: "10.1007/978-981-15-9956-9_11"
+    selected: false
+  - authors: "A. Rastogi, R. Singla"
+    title: Artificial Neural Networks-Based Robustness Prediction of Bilateral Teleoperated Scooping Motion
+    venue: "Advances in Interdisciplinary Engineering, Lecture Notes in Mechanical Engineering"
+    details: "pp. 689–698"
+    year: 2021
+    doi: "10.1007/978-981-15-9956-9_67"
+    selected: true
+  - authors: "R. Singla, S. K. Yadav, J. Hira"
+    title: Augmented Reality-Based Simulation of Spring–Mass System
+    venue: "Advances in Engineering Design, Lecture Notes in Mechanical Engineering"
+    details: "pp. 485–491"
+    year: 2019
+    doi: "10.1007/978-981-13-6469-3_45"
+    selected: false
+  - authors: "R. Singla, V. Agarwal, H. Parthasarathy"
+    title: Nonlinear robot teleoperation with random fluctuations in the feedback controller
+    venue: 2015 International Conference on Computer, Communication and Control (IC4)
+    details: "pp. 1–6"
+    year: 2015
+    doi: "10.1109/IC4.2015.7375514"
+    selected: true
