@@ -1,9 +1,4 @@
 {% assign p = include.project %}
-{% assign has_repo = false %}{% if p.github_repo and p.github_repo != "" %}{% assign has_repo = true %}{% endif %}
-{% assign has_docs = false %}{% if p.documentation_url and p.documentation_url != "" %}{% assign has_docs = true %}{% endif %}
-{% if has_repo or has_docs %}
-<p class="project-links">
-  {% if has_repo %}<a class="btn btn-small" href="{{ p.github_repo }}">Code on GitHub<span class="sr-only"> for {{ p.title }}</span></a>{% endif %}
-  {% if has_docs %}<a class="btn btn-small btn-outline" href="{{ p.documentation_url }}">Documentation<span class="sr-only"> for {{ p.title }}</span></a>{% endif %}
-</p>
+{% if p.documentation_url and p.documentation_url != "" %}
+<p class="project-links"><a class="btn btn-small btn-outline" href="{{ p.documentation_url }}">Documentation<span class="sr-only"> for {{ p.title }}</span></a></p>
 {% endif %}

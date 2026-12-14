@@ -22,8 +22,6 @@ city: Eau Claire, WI
 # Hidden until the personal site is live. Then set it to "https://dr-singla.github.io/"
 personal_site_url: ""
 scholar_url: "https://scholar.google.com/citations?user=9k0E1bUAAAAJ&hl=en"
-faculty_github_url: "https://github.com/dr-singla"
-lab_github_url: "https://github.com/arc-lab-uwec"
 
 # Used by search engines and link previews
 logo: /assets/images/arc-logo-square.png

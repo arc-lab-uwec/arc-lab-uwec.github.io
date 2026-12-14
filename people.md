@@ -14,7 +14,6 @@ lead: A faculty-led lab built around undergraduate researchers.
     <p class="actions">
       {% if site.personal_site_url and site.personal_site_url != "" %}<a class="btn" href="{{ site.personal_site_url }}">Personal faculty website</a>{% endif %}
       <a class="btn btn-outline" href="{{ site.scholar_url }}">Google Scholar</a>
-      <a class="btn btn-outline" href="{{ site.faculty_github_url }}">GitHub</a>
     </p>
     {% for para in f.bio %}<p>{{ para }}</p>{% endfor %}
   </div>

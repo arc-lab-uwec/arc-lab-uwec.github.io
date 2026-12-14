@@ -20,11 +20,9 @@ title: Home
 <section class="section section-tint">
   <div class="wrap">
     <h2>Undergraduate research projects</h2>
-    <p class="section-intro">Each project is led by an undergraduate researcher. <a href="{{ '/research/' | relative_url }}">See the research areas and project details.</a></p>
-    <div class="grid grid-3">
+    <div class="grid grid-3 grid-projects">
       {% for p in site.data.projects %}
-      <article class="card project-card">
-        {% if p.image and p.image != "" %}<img src="{{ p.image | relative_url }}" alt="{{ p.image_alt }}" loading="lazy">{% endif %}
+      <article class="card card-accent">
         <h3><a href="{{ '/research/' | relative_url }}#{{ p.id }}">{{ p.title }}</a></h3>
         <p class="meta">{{ p.student }} · {{ p.platform }}</p>
         <p>{{ p.summary }}</p>

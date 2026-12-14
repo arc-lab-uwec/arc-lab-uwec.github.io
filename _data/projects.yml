@@ -1,5 +1,4 @@
 # One entry per research project. Reusable for a personal faculty site.
-#   github_repo:        e.g. "https://github.com/arc-lab-uwec/spoon-delivery-safety"
 #   documentation_url:  link to a wiki, protocol, dataset or write-up
 # Leave them "" until the link exists; the button then stays hidden.
 - id: safety-shared-autonomy
@@ -23,7 +22,6 @@
     abstract on this work was submitted to NCUR 2027.
   image: /assets/images/xarm7-assistive-setup.jpg
   image_alt: UFactory xArm 7 beside a small NAO humanoid robot on a lab table
-  github_repo: ""
   documentation_url: ""
 
 - id: haptic-guidance
@@ -47,7 +45,6 @@
     to NCUR 2027.
   image: /assets/images/touchx-haptic-workstation.jpg
   image_alt: Touch X haptic device next to a monitor showing a virtual brain task
-  github_repo: ""
   documentation_url: ""
 
 - id: vision-tendon-hand
@@ -68,5 +65,4 @@
     begun. Vision-based control and characterization experiments are planned.
   image: ""          # add e.g. /assets/images/vision-hand.jpg when a photo exists
   image_alt: ""
-  github_repo: ""
   documentation_url: ""
