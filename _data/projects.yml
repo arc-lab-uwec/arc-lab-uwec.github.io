@@ -9,17 +9,18 @@
   platform: UFactory xArm 7
   summary: >-
     How can a robot help with a task close to a person's face while respecting a
-    safety boundary? This project studies endpoint-constrained safety strategies
-    using assistive robotic spoon delivery as the test task.
+    safety boundary? This project compares safety strategies, such as blocking an
+    unsafe command or redirecting the endpoint, using assistive robotic spoon
+    delivery as the test task.
   focus:
     - Endpoint-constrained safety strategies
     - Assistive robotic spoon delivery
     - Experimental evaluation on a robotic manipulator
-  preliminary_finding: >-
-    In a 50-trial benchtop study with a fixed strategy order, redirecting unsafe
-    targets completed 25 of 25 trials and blocking them completed 15 of 25. All
-    completed endpoints respected the 80 mm boundary. The full motion path was
-    not verified, so this does not establish safe motion or safety for human use.
+  progress: >-
+    A first comparison of safety strategies was presented as a poster in July
+    2026. Current work focuses on calibrating and synchronizing the robot arm, a
+    wrist camera and a force/torque sensor for assistive manipulation. An
+    abstract on this work was submitted to NCUR 2027.
   image: /assets/images/xarm7-assistive-setup.jpg
   image_alt: UFactory xArm 7 beside a small NAO humanoid robot on a lab table
   github_repo: ""
@@ -38,11 +39,12 @@
     - Touch X haptic interaction
     - Precision tasks with force feedback
     - Biopsy-inspired experimental environments
-  preliminary_finding: >-
-    In a 40-trial, single-operator, fixed-order experiment, mean depth error was
-    lower with haptic guidance (2.40 mm vs. 8.89 mm). The result is descriptive
-    and does not establish clinical effectiveness; a counterbalanced study with
-    multiple participants is needed.
+  progress: >-
+    The summer 2026 poster examined depth control and circular-path performance
+    in a biopsy-inspired task. The work has since moved to how force is limited
+    at contact transitions in a haptic surgical trainer: a first-author
+    conference paper was accepted for WcAISR 2027, and an abstract was submitted
+    to NCUR 2027.
   image: /assets/images/touchx-haptic-workstation.jpg
   image_alt: Touch X haptic device next to a monitor showing a virtual brain task
   github_repo: ""
@@ -54,14 +56,16 @@
   status: Active
   platform: Tendon-driven robotic hand
   summary: >-
-    This project examines how well a tendon-driven robotic hand performs when it
-    is controlled through vision, using experimental characterization and
-    performance evaluation.
+    This project builds a tendon-driven robotic hand and examines how well it
+    performs when controlled through vision, using experimental characterization
+    and performance evaluation.
   focus:
     - Vision-based control
     - Robotic hand characterization
     - Experimental performance evaluation
-  preliminary_finding: ""
+  progress: >-
+    Fabrication is under way: the parts are being 3D printed and assembly has
+    begun. Vision-based control and characterization experiments are planned.
   image: ""          # add e.g. /assets/images/vision-hand.jpg when a photo exists
   image_alt: ""
   github_repo: ""

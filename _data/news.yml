@@ -1,4 +1,4 @@
-# Newest first.  status must be one of: completed, accepted, submitted, upcoming
+# Newest first.  status must be one of: published, completed, accepted, submitted, upcoming
 - date: January 2027
   status: upcoming
   title: WcAISR 2027 conference presentation
@@ -11,8 +11,16 @@
   title: Abstracts submitted to NCUR 2027
   text: >-
     Payton Triebold and Troy VerStrate submitted research abstracts to the
-    National Conference on Undergraduate Research (NCUR) 2027. The abstracts are
-    awaiting a decision.
+    National Conference on Undergraduate Research (NCUR) 2027. Decisions are
+    expected on January 13, 2027.
+
+- date: December 2026
+  status: published
+  title: Faculty journal article published
+  text: >-
+    "Stroock–Varadhan structured counter-noise control for quantum systems under
+    Markov-modulated Lévy disturbances," by Rohit Singla and Harish
+    Parthasarathy, was published in Quantum Information Processing.
 
 - date: November 2026
   status: accepted
@@ -22,14 +30,6 @@
     Trainer," with Troy VerStrate as first author and Rohit Singla as coauthor,
     was accepted for the World Conference on Autonomous Intelligent Systems &
     Robotics (WcAISR 2027).
-
-- date: November 2026
-  status: accepted
-  title: Faculty journal article accepted
-  text: >-
-    "Stroock–Varadhan Structured Counter-Noise Control for Quantum Systems under
-    Markov-Modulated Lévy Disturbances" was accepted for publication in Quantum
-    Information Processing.
 
 - date: October 2026
   status: completed

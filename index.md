@@ -5,7 +5,6 @@ title: Home
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">University of Wisconsin–Eau Claire · Physics and Astronomy</p>
       <h1>Human-Centered Robotics and Intelligent Control</h1>
       <p class="lead">The Assistive Robotics &amp; Control Laboratory (ARC Lab) studies how robots and haptic devices can assist people safely, through hands-on experiments led by undergraduate researchers.</p>
       <p class="actions">
@@ -18,23 +17,10 @@ title: Home
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <h2>Research areas</h2>
-    <div class="grid grid-3">
-      {% for area in site.data.research_areas %}
-      <div class="card card-accent">
-        <h3>{{ area.title }}</h3>
-        <p>{{ area.text }}</p>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
 <section class="section section-tint">
   <div class="wrap">
     <h2>Undergraduate research projects</h2>
+    <p class="section-intro">Each project is led by an undergraduate researcher. <a href="{{ '/research/' | relative_url }}">See the research areas and project details.</a></p>
     <div class="grid grid-3">
       {% for p in site.data.projects %}
       <article class="card project-card">

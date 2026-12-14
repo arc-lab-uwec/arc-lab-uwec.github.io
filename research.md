@@ -15,8 +15,8 @@ description: ARC Lab research projects in safety-aware assistive manipulation, h
     <ul>
       {% for f in p.focus %}<li>{{ f }}</li>{% endfor %}
     </ul>
-    {% if p.preliminary_finding and p.preliminary_finding != "" %}
-    <p class="finding"><strong>Preliminary finding.</strong> {{ p.preliminary_finding }}</p>
+    {% if p.progress and p.progress != "" %}
+    <p class="finding"><strong>Where it stands.</strong> {{ p.progress }}</p>
     {% endif %}
     {% include project-links.html project=p %}
   </div>

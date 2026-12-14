@@ -15,10 +15,9 @@
     <div>
       <h2>Links</h2>
       <ul>
-        {% if site.personal_site_url and site.personal_site_url != "" %}<li><a href="{{ site.personal_site_url }}">Dr. Singla's faculty website</a></li>{% endif %}
+        <li><a href="{{ '/join-us/' | relative_url }}">Join the lab</a></li>
         {% if site.scholar_url and site.scholar_url != "" %}<li><a href="{{ site.scholar_url }}">Google Scholar</a></li>{% endif %}
-        {% if site.lab_github_url and site.lab_github_url != "" %}<li><a href="{{ site.lab_github_url }}">ARC Lab on GitHub</a></li>{% endif %}
-        {% if site.faculty_github_url and site.faculty_github_url != "" %}<li><a href="{{ site.faculty_github_url }}">Dr. Singla on GitHub</a></li>{% endif %}
+        {% if site.personal_site_url and site.personal_site_url != "" %}<li><a href="{{ site.personal_site_url }}">Dr. Singla's faculty website</a></li>{% endif %}
       </ul>
     </div>
   </div>

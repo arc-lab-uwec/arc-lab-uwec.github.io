@@ -29,21 +29,27 @@ lab_presentations:
     status_label: Poster presented
 
 lab_submissions:
-  - title: Research abstracts submitted to NCUR 2027
-    authors: "Payton Triebold; Troy VerStrate"   # TODO: add titles and full author lists
-    venue: National Conference on Undergraduate Research, submitted December 2026
+  - title: Calibrating and Synchronizing a Robot Arm, Wrist Camera, and Force/Torque Sensor for Assistive Manipulation
+    authors: "Payton Triebold and Rohit Singla"
+    venue: Abstract, National Conference on Undergraduate Research (NCUR 2027)
     status: submitted
     status_label: Submitted, not yet accepted
+    note: Submitted December 4, 2026. Decision expected January 13, 2027.
+  - title: "Letting Force Fall Fast: Rise-Only Slew Limiting for Contact Transitions in a Haptic Surgical Trainer"
+    authors: "Troy VerStrate and Rohit Singla"
+    venue: Abstract, National Conference on Undergraduate Research (NCUR 2027)
+    status: submitted
+    status_label: Submitted, not yet accepted
+    note: Submitted December 4, 2026. Decision expected January 13, 2027.
 
 # ---------------- Faculty scholarship ----------------
 faculty_in_press:
-  # TODO VERIFY: add the author list exactly as it appears on the proof.
-  - title: "Stroock–Varadhan Structured Counter-Noise Control for Quantum Systems under Markov-Modulated Lévy Disturbances"
-    authors: ""
-    venue: Quantum Information Processing (Springer)
-    status: accepted
-    status_label: Accepted for publication, November 2026
-    doi: ""
+  - title: "Stroock–Varadhan structured counter-noise control for quantum systems under Markov-modulated Lévy disturbances"
+    authors: "Rohit Singla and Harish Parthasarathy"
+    venue: Quantum Information Processing 25, article 399 (Springer)
+    status: published
+    status_label: Published, December 2026
+    doi: "10.1007/s11128-026-05430-8"
 
 faculty_journals:
   - authors: "R. Singla, R. Verschae, H. Parthasarathy"

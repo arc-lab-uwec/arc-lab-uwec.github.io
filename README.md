@@ -122,11 +122,3 @@ git push
 * Equipment specifications should match the manufacturer's documentation.
 * `.gitignore` blocks PDF and Word files. To publish a PDF on purpose, add it
   with `git add -f path/to/file.pdf`.
-
-## Open items
-
-- [ ] Author list for the accepted *Quantum Information Processing* article
-- [ ] Titles and authors of the NCUR 2027 abstracts, and the decisions
-- [ ] Photo of the vision-controlled tendon-driven robotic hand
-- [ ] Project repository links
-- [ ] After January 22, 2027: update the WcAISR presentation entry

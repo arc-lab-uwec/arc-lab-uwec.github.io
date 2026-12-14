@@ -12,7 +12,7 @@ lead: Work produced with ARC Lab students is listed separately from earlier facu
 <h3>Student posters</h3>
 {% include lab-output.html items=site.data.publications.lab_presentations %}
 
-<h3>Under review</h3>
+<h3>Abstracts submitted, decision pending</h3>
 {% include lab-output.html items=site.data.publications.lab_submissions %}
 
 <h2 id="faculty-recent">Recent faculty article</h2>

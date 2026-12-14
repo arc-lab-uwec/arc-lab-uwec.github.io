@@ -1,8 +1,11 @@
 :root {
-  --navy: #07295a;
-  --navy-dark: #051d40;
-  --gold: #c9930a;
-  --gold-light: #f0c04a;
+  /* Blue and gold follow the university's colors (blue ~ #2B3E85, gold ~ #EDAC1A).
+     Gold is used for lines, backgrounds and large type only, never for small text on white. */
+  --navy: #2b3e85;
+  --navy-dark: #1d2b5e;
+  --gold: #edac1a;
+  --gold-light: #f4c04a;
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='18' viewBox='0 0 160 18'%3E%3Cpath d='M0 6 C20 -1 20 -1 40 6 S60 13 80 6 S100 -1 120 6 S140 13 160 6' fill='none' stroke='%23edac1a' stroke-width='1.6'/%3E%3Cpath d='M0 12 C20 5 20 5 40 12 S60 19 80 12 S100 5 120 12 S140 19 160 12' fill='none' stroke='%23edac1a' stroke-width='1.6' opacity='.55'/%3E%3C/svg%3E");
   --charcoal: #222a33;
   --muted: #4f5a66;
   --tint: #f4f5f7;
@@ -20,7 +23,7 @@ body {
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--navy); text-underline-offset: 2px; }
 a:hover { color: #7a5800; }
-:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; box-shadow: 0 0 0 5px var(--gold); }
 h1, h2, h3 { color: var(--navy); line-height: 1.25; margin: 0 0 .6rem; text-wrap: balance; }
 h1 { font-size: clamp(1.8rem, 4vw, 2.7rem); }
 h2 { font-size: 1.55rem; margin-top: 2.4rem; }
@@ -33,9 +36,16 @@ address { font-style: normal; }
 .skip-link:focus { left: 1rem; top: 1rem; background: var(--white); padding: .5rem 1rem; z-index: 10; }
 
 /* Header */
-.site-header { border-bottom: 3px solid var(--gold); }
-.header-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding: .8rem 0; }
-.brand img { width: 250px; }
+.top-bar { background: var(--navy); color: var(--white); font-size: .88rem; letter-spacing: .01em; }
+.top-bar .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1.5rem; padding: .4rem 0; }
+.top-bar span:first-child { font-weight: 700; }
+.site-header { background: var(--white); border-bottom: 4px solid var(--gold); }
+.header-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding: .7rem 0; }
+.brand { display: flex; align-items: center; gap: .85rem; text-decoration: none; color: var(--navy); }
+.brand img { width: 58px; height: auto; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-name { font-size: 1.85rem; font-weight: 800; letter-spacing: -.01em; color: var(--navy); }
+.brand-sub { font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-top: .25rem; }
 .site-header ul { display: flex; flex-wrap: wrap; gap: .1rem; list-style: none; margin: 0; padding: 0; }
 .site-header nav a { display: block; padding: .45rem .65rem; text-decoration: none; font-weight: 600; font-size: .98rem; border-bottom: 3px solid transparent; }
 .site-header nav a:hover { border-bottom-color: var(--line); }
@@ -44,12 +54,15 @@ address { font-style: normal; }
 /* Hero and banners */
 .hero, .page-banner { background: var(--navy); color: var(--white); }
 .hero h1, .page-banner h1 { color: var(--white); }
-.hero { padding: 3rem 0; }
+.hero { padding: 3rem 0 3.4rem; position: relative; }
+.hero::after, .page-banner::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: var(--wave) repeat-x center bottom; opacity: .9; }
+.page-banner { position: relative; }
 .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
-.hero img { border-radius: 6px; border-bottom: 5px solid var(--gold); }
+.hero img { border-radius: 6px; }
 .eyebrow { color: var(--gold-light); font-weight: 600; font-size: .92rem; }
+.section-intro { color: var(--muted); max-width: 70ch; }
 .lead { font-size: 1.15rem; max-width: 62ch; }
-.page-banner { padding: 2.2rem 0 1.6rem; border-bottom: 5px solid var(--gold); }
+.page-banner { padding: 2.2rem 0 2.2rem; }
 .page-body { padding-bottom: 3rem; min-height: 40vh; }
 .page-body > p:first-child { margin-top: 2rem; }
 
@@ -94,8 +107,9 @@ address { font-style: normal; }
 .news-list h3 { margin-bottom: .25rem; }
 .news-list p { margin: 0; }
 .tag { display: inline-block; border-radius: 3px; padding: .05rem .55rem; font-size: .82rem; font-weight: 700; border: 1px solid; }
+.tag-published { background: var(--navy); border-color: var(--navy); color: var(--white); }
 .tag-completed { background: var(--navy); border-color: var(--navy); color: var(--white); }
-.tag-accepted { background: #fbeecb; border-color: var(--gold); color: #5c4200; }
+.tag-accepted { background: #fdf0cf; border-color: var(--gold); color: #5c4200; }
 .tag-submitted { background: var(--white); border-color: var(--muted); color: var(--charcoal); }
 .tag-upcoming { background: var(--white); border-color: var(--navy); color: var(--navy); border-style: dashed; }
 .pub-list { list-style: none; padding: 0; }
@@ -114,12 +128,13 @@ th { background: var(--navy); color: var(--white); }
 td:last-child { white-space: nowrap; }
 
 /* Footer */
-.site-footer { background: var(--charcoal); color: #e8ebef; border-top: 5px solid var(--gold); padding: 2rem 0 1rem; font-size: .95rem; }
+.site-footer { background: var(--navy-dark); color: #e8ebef; border-top: 4px solid var(--gold); padding: 2.2rem 0 1rem; font-size: .95rem; position: relative; }
+.site-footer::before { content: ""; position: absolute; left: 0; right: 0; top: -22px; height: 18px; background: var(--wave) repeat-x center top; }
 .site-footer h2 { color: var(--white); font-size: 1.02rem; margin-top: 0; }
 .site-footer a { color: var(--gold-light); }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
-.footer-note { border-top: 1px solid #46505c; margin-top: 1rem; padding-top: 1rem; font-size: .86rem; }
+.footer-note { border-top: 1px solid #3a4a82; margin-top: 1rem; padding-top: 1rem; font-size: .86rem; }
 
 /* Tablet */
 @media (max-width: 900px) {
@@ -132,7 +147,10 @@ td:last-child { white-space: nowrap; }
   .profile img { max-width: 280px; }
   .news-list li { grid-template-columns: 1fr; gap: .4rem; }
   .news-meta { flex-direction: row; align-items: center; gap: .7rem; }
-  .brand img { width: 220px; }
+  .brand img { width: 48px; }
+  .brand-name { font-size: 1.55rem; }
+  .brand-sub { font-size: .7rem; letter-spacing: .04em; }
+  .top-dept { display: none; }
   .site-header nav a { padding: .35rem .5rem; font-size: .93rem; }
 }
 
