@@ -2,6 +2,7 @@
 title: Facilities
 permalink: /facilities/
 lead: Experimental platforms used for ARC Lab research, in the Department of Physics and Astronomy at Phillips Science Hall.
+description: Robotic and haptic equipment used for ARC Lab research at UW–Eau Claire.
 ---
 <div class="grid grid-2">
   {% for item in site.data.facilities %}
@@ -16,4 +17,4 @@ lead: Experimental platforms used for ARC Lab research, in the Department of Phy
 
 ## Software tools
 
-ROS 2 · xArm Python SDK · OpenHaptics SDK · CHAI3D · MATLAB/Simulink · Python
+xArm Python SDK · OpenHaptics SDK · CHAI3D · MATLAB/Simulink · Python

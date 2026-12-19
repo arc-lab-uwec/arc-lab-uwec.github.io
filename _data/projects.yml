@@ -20,8 +20,8 @@
     2026. Current work focuses on calibrating and synchronizing the robot arm, a
     wrist camera and a force/torque sensor for assistive manipulation. An
     abstract on this work was submitted to NCUR 2027.
-  image: /assets/images/xarm7-assistive-setup.jpg
-  image_alt: UFactory xArm 7 beside a small NAO humanoid robot on a lab table
+  image: /assets/images/xarm7-wrist-camera.jpg
+  image_alt: UFactory xArm 7 with a gripper and a wrist-mounted depth camera
   documentation_url: ""
 
 - id: haptic-guidance
@@ -43,8 +43,8 @@
     at contact transitions in a haptic surgical trainer: a first-author
     conference paper was accepted for WcAISR 2027, and an abstract was submitted
     to NCUR 2027.
-  image: /assets/images/touchx-haptic-workstation.jpg
-  image_alt: Touch X haptic device next to a monitor showing a virtual brain task
+  image: /assets/images/touchx-device.jpg
+  image_alt: 3D Systems Touch X haptic device with its stylus resting on a lab bench
   documentation_url: ""
 
 - id: vision-tendon-hand

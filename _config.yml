@@ -24,6 +24,8 @@ personal_site_url: ""
 scholar_url: "https://scholar.google.com/citations?user=9k0E1bUAAAAJ&hl=en"
 
 # Used by search engines and link previews
+twitter:
+  card: summary
 logo: /assets/images/arc-logo-square.png
 
 plugins:

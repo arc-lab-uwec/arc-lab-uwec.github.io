@@ -3,6 +3,7 @@ title: Publications
 permalink: /publications/
 heading: Publications and Presentations
 lead: Work produced with ARC Lab students is listed separately from earlier faculty scholarship.
+description: Publications and presentations from the ARC Lab and its faculty lead.
 ---
 <h2 id="lab">ARC Lab research outputs</h2>
 
@@ -12,7 +13,7 @@ lead: Work produced with ARC Lab students is listed separately from earlier facu
 <h3>Student posters</h3>
 {% include lab-output.html items=site.data.publications.lab_presentations %}
 
-<h3>Abstracts submitted, decision pending</h3>
+<h3>Abstracts submitted to NCUR 2027</h3>
 {% include lab-output.html items=site.data.publications.lab_submissions %}
 
 <h2 id="faculty-recent">Recent faculty article</h2>

@@ -2,6 +2,7 @@
 title: People
 permalink: /people/
 lead: A faculty-led lab built around undergraduate researchers.
+description: Faculty Lead and undergraduate researchers of the ARC Lab at UW–Eau Claire.
 ---
 {% assign f = site.data.people.faculty %}
 <h2>Faculty Lead</h2>
@@ -16,13 +17,9 @@ lead: A faculty-led lab built around undergraduate researchers.
       <a class="btn btn-outline" href="{{ site.scholar_url }}">Google Scholar</a>
     </p>
     {% for para in f.bio %}<p>{{ para }}</p>{% endfor %}
+    <p class="meta"><strong>Education:</strong> {% for e in f.education %}{{ e.degree | split: "," | first }}, {{ e.school | split: "," | first }} ({{ e.year }}){% unless forloop.last %} · {% endunless %}{% endfor %}</p>
   </div>
 </div>
-
-<h3>Education</h3>
-<ul>
-  {% for e in f.education %}<li><strong>{{ e.degree }}</strong>, {{ e.school }}, {{ e.year }}. {{ e.detail }}</li>{% endfor %}
-</ul>
 
 {% if f.show_extended %}
 <h3>Selected research talks</h3>

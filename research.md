@@ -1,7 +1,7 @@
 ---
 title: Research
 permalink: /research/
-lead: Human-centered robotics and intelligent control, studied through experiments that undergraduates help design, run and report.
+lead: Undergraduate research in assistive manipulation, haptics and robot vision.
 description: ARC Lab research projects in safety-aware assistive manipulation, haptic guidance and vision-controlled robotic hands.
 ---
 <h2>Current undergraduate projects</h2>

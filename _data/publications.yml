@@ -9,7 +9,7 @@
 lab_papers:
   - title: Rise-Only Slew Limiting for Contact Transitions in a Haptic Surgical Trainer
     authors: "Troy VerStrate and Rohit Singla"
-    venue: World Conference on Autonomous Intelligent Systems & Robotics (WcAISR 2027)
+    venue: World Conference on Autonomous Intelligent Systems & Robotics (WcAISR 2027), technically co-sponsored by IEEE RAS
     year: 2027
     status: accepted
     status_label: Accepted conference paper
@@ -33,14 +33,12 @@ lab_submissions:
     authors: "Payton Triebold and Rohit Singla"
     venue: Abstract, National Conference on Undergraduate Research (NCUR 2027)
     status: submitted
-    status_label: Submitted, not yet accepted
-    note: Submitted December 4, 2026. Decision expected January 13, 2027.
+    status_label: Submitted
   - title: "Letting Force Fall Fast: Rise-Only Slew Limiting for Contact Transitions in a Haptic Surgical Trainer"
     authors: "Troy VerStrate and Rohit Singla"
     venue: Abstract, National Conference on Undergraduate Research (NCUR 2027)
     status: submitted
-    status_label: Submitted, not yet accepted
-    note: Submitted December 4, 2026. Decision expected January 13, 2027.
+    status_label: Submitted
 
 # ---------------- Faculty scholarship ----------------
 faculty_in_press:

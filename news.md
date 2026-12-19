@@ -1,6 +1,7 @@
 ---
 title: News
 permalink: /news/
-lead: Milestones, labeled by status. "Accepted" and "Submitted" are not the same as presented or published.
+lead: Recent milestones from the ARC Lab.
+description: Recent news from the ARC Lab at UW–Eau Claire.
 ---
 {% include news-list.html %}
