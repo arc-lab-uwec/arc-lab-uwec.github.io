@@ -17,7 +17,6 @@ description: Faculty Lead and undergraduate researchers of the ARC Lab at UW–E
       <a class="btn btn-outline" href="{{ site.scholar_url }}">Google Scholar</a>
     </p>
     {% for para in f.bio %}<p>{{ para }}</p>{% endfor %}
-    <p class="meta"><strong>Education:</strong> {% for e in f.education %}{{ e.degree | split: "," | first }}, {{ e.school | split: "," | first }} ({{ e.year }}){% unless forloop.last %} · {% endunless %}{% endfor %}</p>
   </div>
 </div>
 
